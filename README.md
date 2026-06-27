@@ -318,3 +318,5 @@ Laravel 11، Livewire 3، Alpine.js، Tailwind CSS (CDN)، Leaflet.js، SQLite/M
 
 ---
 
+م إرفاق فيديو توضيحي يعرض النسخة الأولية (MVP) للنظام، ويتضمن استعراضًا لأهم الوظائف وسير العمل والميزات الرئيسية للمشروع.project mvp.md
+
